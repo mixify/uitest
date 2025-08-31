@@ -1,0 +1,51 @@
+ta<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Inventory System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="inventory-panel">
+            <h2>Shared Inventory</h2>
+            <div id="inventory" class="inventory">
+                <div class="block purple-block" draggable="true" data-type="purple" data-size="1">
+                    <span>Purple - Size 1</span>
+                </div>
+                <div class="block purple-block" draggable="true" data-type="purple" data-size="2">
+                    <span>Purple - Size 2</span>
+                </div>
+                <div class="block purple-block" draggable="true" data-type="purple" data-size="3">
+                    <span>Purple - Size 3</span>
+                </div>
+                <div class="block orange-block" draggable="true" data-type="orange" data-size="1">
+                    <span>Orange - Size 1</span>
+                </div>
+                <div class="block orange-block" draggable="true" data-type="orange" data-size="2">
+                    <span>Orange - Size 2</span>
+                </div>
+                <div class="block orange-block" draggable="true" data-type="orange" data-size="3">
+                    <span>Orange - Size 3</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="memory-panel">
+            <h2>Character's Memory</h2>
+            <div id="memory-ui" class="memory-ui">
+                <div id="face-node" class="face-node">
+                    <div class="face-icon">👤</div>
+                    <span>Face</span>
+                    <div class="connection-points" id="face-connections"></div>
+                </div>
+                <div id="connections-area" class="connections-area"></div>
+                <svg id="connection-lines" class="connection-lines"></svg>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
